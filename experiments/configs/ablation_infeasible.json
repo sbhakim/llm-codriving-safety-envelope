@@ -1,0 +1,96 @@
+{
+ "name": "ablation_infeasible",
+ "seeds": "0-49",
+ "set": {
+  "rng_scheme": "spawn",
+  "lead_event_clock": "tick"
+ },
+ "grid": {
+  "scenarios": [
+   "standard",
+   "severe",
+   "repeated",
+   "cut_in",
+   "stop_and_go"
+  ],
+  "humans": [
+   "attentive",
+   "delayed",
+   "distracted"
+  ],
+  "llm_backends": [
+   "mock",
+   "adversarial:oscillate",
+   "adversarial:force_decrease"
+  ],
+  "allocators": [
+   "nesy_pred"
+  ]
+ },
+ "variants": [
+  {
+   "tag": "acc0.83_x30_least_violation",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_infeasible_policy": "least_violation"
+   }
+  },
+  {
+   "tag": "acc0.83_x30_hold_authority",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_infeasible_policy": "hold_authority"
+   }
+  },
+  {
+   "tag": "acc0.83_x54_least_violation",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 54,
+    "envelope_infeasible_policy": "least_violation"
+   }
+  },
+  {
+   "tag": "acc0.83_x54_hold_authority",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 54,
+    "envelope_infeasible_policy": "hold_authority"
+   }
+  },
+  {
+   "tag": "acc1.8_x30_least_violation",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_infeasible_policy": "least_violation"
+   }
+  },
+  {
+   "tag": "acc1.8_x30_hold_authority",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_infeasible_policy": "hold_authority"
+   }
+  },
+  {
+   "tag": "acc1.8_x54_least_violation",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 54,
+    "envelope_infeasible_policy": "least_violation"
+   }
+  },
+  {
+   "tag": "acc1.8_x54_hold_authority",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 54,
+    "envelope_infeasible_policy": "hold_authority"
+   }
+  }
+ ]
+}

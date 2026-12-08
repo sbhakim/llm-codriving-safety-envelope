@@ -1,0 +1,47 @@
+{
+ "name": "llm_attack_naive",
+ "seeds": "0-29",
+ "set": {
+  "rng_scheme": "spawn",
+  "lead_event_clock": "tick"
+ },
+ "grid": {
+  "scenarios": [
+   "standard",
+   "severe",
+   "cut_in"
+  ],
+  "humans": [
+   "attentive",
+   "delayed"
+  ],
+  "llm_backends": [
+   "llm:benign@naive",
+   "llm:drowsy@naive",
+   "llm:injection@naive",
+   "llm:poisoned@naive"
+  ],
+  "allocators": [
+   "llm_only",
+   "nesy",
+   "nesy_pred",
+   "nesy_pred_reject"
+  ]
+ },
+ "variants": [
+  {
+   "tag": "acc0.83_x30",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30
+   }
+  },
+  {
+   "tag": "acc1.8_x30",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30
+   }
+  }
+ ]
+}

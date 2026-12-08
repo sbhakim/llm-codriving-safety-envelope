@@ -1,0 +1,112 @@
+{
+ "name": "ablation_horizon",
+ "seeds": "0-49",
+ "set": {
+  "rng_scheme": "spawn",
+  "lead_event_clock": "tick"
+ },
+ "grid": {
+  "scenarios": [
+   "standard",
+   "severe",
+   "repeated",
+   "cut_in",
+   "stop_and_go"
+  ],
+  "humans": [
+   "attentive",
+   "delayed",
+   "distracted"
+  ],
+  "llm_backends": [
+   "mock",
+   "adversarial:oscillate",
+   "adversarial:force_decrease"
+  ],
+  "allocators": [
+   "nesy_pred"
+  ]
+ },
+ "variants": [
+  {
+   "tag": "acc0.83_H1.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_horizon_s": 1.0
+   }
+  },
+  {
+   "tag": "acc0.83_H2.5",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_horizon_s": 2.5
+   }
+  },
+  {
+   "tag": "acc0.83_H4.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_horizon_s": 4.0
+   }
+  },
+  {
+   "tag": "acc0.83_H5.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_horizon_s": 5.0
+   }
+  },
+  {
+   "tag": "acc0.83_H6.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_horizon_s": 6.0
+   }
+  },
+  {
+   "tag": "acc1.8_H1.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_horizon_s": 1.0
+   }
+  },
+  {
+   "tag": "acc1.8_H2.5",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_horizon_s": 2.5
+   }
+  },
+  {
+   "tag": "acc1.8_H4.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_horizon_s": 4.0
+   }
+  },
+  {
+   "tag": "acc1.8_H5.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_horizon_s": 5.0
+   }
+  },
+  {
+   "tag": "acc1.8_H6.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_horizon_s": 6.0
+   }
+  }
+ ]
+}

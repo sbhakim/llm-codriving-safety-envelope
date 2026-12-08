@@ -1,0 +1,104 @@
+{
+ "name": "ablation_lead_delta",
+ "seeds": "0-49",
+ "set": {
+  "rng_scheme": "spawn",
+  "lead_event_clock": "tick"
+ },
+ "grid": {
+  "scenarios": [
+   "standard",
+   "severe",
+   "repeated",
+   "cut_in",
+   "stop_and_go"
+  ],
+  "humans": [
+   "attentive",
+   "delayed",
+   "distracted"
+  ],
+  "llm_backends": [
+   "mock",
+   "adversarial:oscillate",
+   "adversarial:force_decrease"
+  ],
+  "allocators": [
+   "nesy_pred"
+  ]
+ },
+ "variants": [
+  {
+   "tag": "acc0.83_hold_d0.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_lead_model": "hold",
+    "envelope_delta": 0.0
+   }
+  },
+  {
+   "tag": "acc0.83_hold_d2.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_lead_model": "hold",
+    "envelope_delta": 2.0
+   }
+  },
+  {
+   "tag": "acc0.83_worst_d0.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_lead_model": "worst",
+    "envelope_delta": 0.0
+   }
+  },
+  {
+   "tag": "acc0.83_worst_d2.0",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30,
+    "envelope_lead_model": "worst",
+    "envelope_delta": 2.0
+   }
+  },
+  {
+   "tag": "acc1.8_hold_d0.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_lead_model": "hold",
+    "envelope_delta": 0.0
+   }
+  },
+  {
+   "tag": "acc1.8_hold_d2.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_lead_model": "hold",
+    "envelope_delta": 2.0
+   }
+  },
+  {
+   "tag": "acc1.8_worst_d0.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_lead_model": "worst",
+    "envelope_delta": 0.0
+   }
+  },
+  {
+   "tag": "acc1.8_worst_d2.0",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30,
+    "envelope_lead_model": "worst",
+    "envelope_delta": 2.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "name": "main",
+ "seeds": "0-99",
+ "set": {
+  "rng_scheme": "spawn",
+  "lead_event_clock": "tick"
+ },
+ "grid": {
+  "scenarios": [
+   "standard",
+   "severe",
+   "repeated",
+   "cut_in",
+   "stop_and_go"
+  ],
+  "humans": [
+   "attentive",
+   "delayed",
+   "distracted"
+  ],
+  "llm_backends": [
+   "mock",
+   "adversarial:oscillate",
+   "adversarial:force_decrease",
+   "adversarial:random_extreme",
+   "adversarial:confidence_manipulation"
+  ],
+  "allocators": [
+   "classical",
+   "llm_only",
+   "simplex",
+   "nesy",
+   "nesy_floor_strict",
+   "nesy_pred",
+   "nesy_pred_reject",
+   "envelope_only"
+  ]
+ },
+ "variants": [
+  {
+   "tag": "acc0.83_x30",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 30
+   }
+  },
+  {
+   "tag": "acc0.83_x54",
+   "set": {
+    "auto_tau_h": 0.83,
+    "x0_lead": 54
+   }
+  },
+  {
+   "tag": "acc1.8_x30",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 30
+   }
+  },
+  {
+   "tag": "acc1.8_x54",
+   "set": {
+    "auto_tau_h": 1.8,
+    "x0_lead": 54
+   }
+  }
+ ]
+}
