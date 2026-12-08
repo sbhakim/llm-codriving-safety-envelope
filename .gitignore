@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+secrets*
+credentials*
+
+# Testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+*.ipynb
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Simulation outputs, cached LLM answers and logs
+output/
+outputs/
+results/
+runs/
+logs/
+llm_cache/
+*.log
+*.out
+nohup.out
+
+# Data and result files
+*.csv
+*.tsv
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.parquet
+*.jsonl
+*.zip
+*.tar
+*.tar.gz
+
+# Figures and paper sources
+figures/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.eps
+*.svg
+!assets/overview.svg
+*.tex
+*.bib
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
+make_figures.py
+make_tables.py
+
+# Notes, scratch and backups
+*.md
+!README.md
+notes/
+scratch/
+tmp/
+*.bak
+*.orig
+*.tmp
+*_backup*
+*_legacy*
